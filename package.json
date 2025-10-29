@@ -1,0 +1,23 @@
+{
+  "name": "lezione-git",
+  "version": "1.0.0",
+  "description": "- git diff - git clone - git push - git fetch - git remote",
+  "homepage": "https://github.com/marcorobol/lezione-git#readme",
+  "bugs": {
+    "url": "https://github.com/marcorobol/lezione-git/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcorobol/lezione-git.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

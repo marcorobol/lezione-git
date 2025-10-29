@@ -4,3 +4,4 @@
 - git clone
 - git push
 - git fetch
+- git remote
