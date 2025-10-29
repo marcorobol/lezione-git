@@ -14,10 +14,18 @@
   "author": "",
   "type": "module",
   "main": "index.js",
+  "nodeResolution": {
+    "type": "es2022"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "express": "^5.1.0"
+    "@npmcli/package-json": "^7.0.1",
+    "express": "^5.1.0",
+    "lodash": "^4.17.21",
+    "package": "^1.0.1",
+    "pkginfo": "^0.4.1",
+    "uuid": "^13.0.0"
   }
 }
