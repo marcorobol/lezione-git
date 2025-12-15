@@ -1,0 +1,42 @@
+{
+  "name": "lezione-git",
+  "version": "1.0.0",
+  "description": "- git diff - git clone - git push - git fetch - git remote",
+  "homepage": "https://github.com/marcorobol/lezione-git#readme",
+  "bugs": {
+    "url": "https://github.com/marcorobol/lezione-git/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marcorobol/lezione-git.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "nodeResolution": {
+    "type": "es2022"
+  },
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest",
+    "dev-jwt": "node -r dotenv/config jsonwebtoken.js"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "dotenv": "^17.2.3",
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "@npmcli/package-json": "^7.0.1",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "lodash": "^4.17.21",
+    "mongoose": "^8.20.1",
+    "package": "^1.0.1",
+    "pkginfo": "^0.4.1",
+    "uuid": "^13.0.0"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

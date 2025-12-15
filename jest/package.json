@@ -1,0 +1,22 @@
+{
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "nodeResolution": {
+    "type": "es2022"
+  },
+  "scripts": {
+    "test": "NODE_OPTIONS=--experimental-vm-modules jest"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "dotenv": "^17.2.3",
+    "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "@npmcli/package-json": "^7.0.1"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

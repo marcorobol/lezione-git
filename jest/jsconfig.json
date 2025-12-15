@@ -1,0 +1,13 @@
+{
+"compilerOptions": {
+    "module": "es2022",
+    "target": "es2022",
+    "moduleResolution": "node",
+    "allowJs": true,
+    "checkJs": true
+    },
+    "exclude": [
+    "node_modules",
+    "**/node_modules/*"
+    ]
+}

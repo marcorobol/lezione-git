@@ -1,0 +1,71 @@
+<!DOCTYPE html> <!-- HTML5 document -->
+<html> <!-- Root element -->
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style>
+            body { /* Element Selector */
+                background-color: #439c59; /* Property and Value */
+            }
+            .borded { /* Class Selector */
+                border: 1px solid red;
+                text-align: center;
+            }
+            a:hover { /* Pseudo-classes Selector */
+                padding-top: 50px;
+            }
+        </style>
+    </head> <!-- Meta information about the page -->
+    <body> <!-- Visible content -->
+        <h1 id="titolo">EasyLib</h1> <!-- Heading -->
+        <div class="w-md">
+            <div class="chat chat-start">
+                <div class="chat-bubble">
+                    It's over Anakin,
+                    <br />
+                    I have the high ground.
+                </div>
+            </div>
+            <div class="chat chat-end">
+                <div class="chat-bubble">You underestimate my power!</div>
+            </div>
+        </div>
+        <p>Here is the list of books.</p> <!-- Paragraph -->
+        <ul id="books" class="list borded"> <!-- List -->
+            <li> <!-- List element -->
+                <a href="./api/v1/books/1">Book 1</a> <!-- Hyperlink, the `href` attribute -->
+            </li>
+            <li> <!-- List element -->
+                <a href="./api/v1/books/2">Book 2</a> <!-- Hyperlink, the `href` attribute -->
+            </li>
+        </ul>
+
+        <script>
+            console.log( "Hello World" );
+
+            const titolo = document.getElementById('titolo'); // Get the list where we will place our authors
+            titolo.innerHTML = "<a href='https://easylib.it'>EasyLib.it</a>";
+        
+            fetch('http://localhost:3000/api/v1/books')
+            .then( resp => resp.json() )
+            // .then( console.log )
+            .then( data => {
+                const booksList = document.getElementById('books'); // Get the list where we will place our authors
+                booksList.innerHTML = ''; // Clear the list
+
+                data.forEach( book => {
+                    const li = document.createElement('li'); // Create a new list element
+                    const a = document.createElement('a'); // Create a new link element
+                    a.href = `./api/v1/books/${book.id}`; // Set the link href
+                    a.textContent = book.title; // Set the link text
+                    li.appendChild(a); // Add the link to the list element
+                    booksList.appendChild(li); // Add the list element to the list
+                });
+            });
+
+        </script>
+
+    </body>
+</html>
